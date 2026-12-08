@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>تقرير الذكاء الاصطناعى التوليدى - تطبيقات الانترنت</title>
+    <style>
+        body { 
+            background-color: white;
+            color: black ;
+            font-family: Tahoma;
+            line-height: 1.8;
+            }
+            
+            .box{
+            max-width: 850px;
+            margin: auto;
+            background-color: whitesmoke;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        h1 {
+          
+            color: black;
+            font-size: 24px;
+        }
+
+        h2 {
+            color: black;
+            font-size: 19px;
+            margin-top: 25px;
+        }
+
+        .buttons {
+            margin: 18px 0;
+        }
+
+        button {
+            background-color: white;
+            color: blue;
+            padding: 10px 16px;
+            border-radius: 
+        }
+
+        #welcome-msg {
+            font-weight: bold;
+            color: green;
+            margin-top: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: 
+        }
+
+        th, td {
+                 border: 1px solid gray;
+        }
+
+        th {
+            background-color: white;
+        }
+    </style>
+</head>
+<body>
+<div class="box">
+    <h1>الذكاء الاصطناعي التوليدي كعامل مساعد للمطورين</h1>
+    <p><strong>اسم الطالبة:</strong> أمنية محمد عبد المنعم</p>
+    <p><strong>الرقم الجامعي:</strong> 2500540</p>
+    <p><strong>المقرر:</strong> تطبيقات الإنترنت والمنصات الإلكترونية</p>
+
+    <div class="buttons">
+        <button type="button" onclick="showWelcome()">رسالة ترحيب</button>
+        <button type="button" onclick="changeColor()">تغيير لون الخلفية</button>
+    </div>
+    <p id="welcome-msg"></p>
+
+    <h2>1. المقدمة</h2>
+    <p>شهد قطاع تطوير البرمجيات وبناء المنصات الإلكترونية تحولاً جذرياً بفضل طفرة <strong>الذكاء الاصطناعي التوليدي</strong>، حيث أصبح بمثابة مساعد عملي للمطورين والمبتدئين لتسهيل فهم الأكواد وتسريع الإنجاز.</p>
+
+    <h2>2. عرض الموضوع ومقارنة توضيحية</h2>
+    <p>يساعد الذكاء الاصطناعي المطورين في تسريع إنجاز المهام البرمجية وتسهيل فهم الأكواد مقارنة بالطرق التقليدية:</p>
+
+    <table>
+        <tr>
+            <th>وجه المقارنة</th>
+            <th>التطوير التقليدي</th>
+            <th>التطوير بالذكاء الاصطناعي</th>
+        </tr>
+        <tr>
+            <td>الوقت المستغرق</td>
+            <td>طويل في البحث وتتبع الأخطاء</td>
+            <td>قصير جداً وسريع الإنجاز</td>
+        </tr>
+        <tr>
+            <td>شرح الأكواد للمبتدئين</td>
+            <td>يحتاج للبحث في الكتب والتوثيقات</td>
+            <td>شرح فوري وتفاعلي سطراً بسطر</td>
+        </tr>
+    </table>
+
+    <h2>3. المراجع والمصادر</h2>
+    <ul>
+        <li><a href="https://developer.mozilla.org" target="_blank">موقع MDN Web Docs لتوثيق الويب</a></li>
+        <li><a href="https://www.w3schools.com" target="_blank">موقع W3Schools لتعلم البرمجة</a></li>
+        <li>مقالات أكاديمية حول هندسة البرمجيات والذكاء الاصطناعي التوليدي</li>
+    </ul>
+</div>
+
+<script>
+    function showWelcome() {
+              document.getElementById("welcome-text").textContent = "أهلاً بكِ في صفحتي الخاصة بتقرير الذكاء الاصطناعي التوليدي.";
+    }
+
+    function changeColor() {
+        document.body.style.backgroundColor = "white";
+    }
+</script>
+</body>
+</html>
